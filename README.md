@@ -15,7 +15,7 @@
 |Oct&nbsp;2026|SECTOR&nbsp;2026|Main&nbsp;Stage|||
 |Oct&nbsp;2026|SECTOR&nbsp;2026|Arsenal|||
 |Aug&nbsp;2026|DEFCON&nbsp;34|Main&nbsp;Stage|[CloudBashing: Exploiting free CloudShells for mining, networking, exfil, and persistence at scale](DC34_MainStage_CloudBashing.pdf)|[Youtube](https://www.youtube.com/live/oOTYH69YSRs?t=24185s)|
-|Aug&nbsp;2026|DEFCON&nbsp;34|Cloud&nbsp;Village|[CloudBashing: Exploiting free CloudShells for mining, networking, exfil, and persistence at scale](DC34_CloudVillage.pdf)||
+|Aug&nbsp;2026|DEFCON&nbsp;34|Cloud&nbsp;Village|[CloudBashing: Exploiting free CloudShells for mining, networking, exfil, and persistence at scale](DC34_CloudVillage.pdf)|[Youtube](https://www.youtube.com/watch?v=UsphlOU96tw&list=PLW8zzCTnnIUA)|
 |Aug&nbsp;2026|BSidesLV&nbsp;2026|Main&nbsp;Stage|[CloudBashing: Exploiting free CloudShells for mining, networking, exfil, and persistence at scale](BSidesLV_2026.pdf)|[Youtube](https://www.youtube.com/live/tzdVnYZYvcM?si=1L6aw1UR8r87pXLS&t=6133)|
 |Apr&nbsp;2026|BSidesCharm&nbsp;2026|Main&nbsp;Stage|[CloudShell Abuse: a CTF, API, and persistent access to CPU/network/storage](BSidesCharm_2026_CloudShell_Abuse.pdf)|[Youtube]()|
 |Mar&nbsp;2026|RSAC&nbsp;2026|Main&nbsp;Stage|[Storms on the Horizon: Defending Against the Next Storm-2372](HT-T01-Storms-Horizon-Defending-Next-Storm-2372.pdf)|[Youtube]()|
